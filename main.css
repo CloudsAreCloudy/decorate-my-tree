@@ -10,7 +10,16 @@ body {
     text-align: center;
     font-family: "Grenze Gotisch", serif;
     padding:16px;
-    min-height: 100vh;
+    min-height: 90vh;
+    max-height:95vh;
+}
+
+body h1 {
+    margin-top: 70px;
+}
+
+.footer {
+    margin-top: 130px;
 }
 
 #tree {
@@ -33,6 +42,14 @@ body {
 .outline {
     background: transparent;
     color: inherit;
+    border-radius: 7px;
+    padding: 5px;
+    margin: 0px 8px;
+    transition: transform 0.2s ease;
+}
+
+.outline:hover {
+    transform: scale(115%, 115%);
 }
 
 .gift {
@@ -47,4 +64,78 @@ body {
 
 #tree.placing .gift {
     pointer-events: none;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background: #e5f3e9;
+}
+
+.nameinput {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align:left;
+}
+
+.nameinput label {
+    color:#23395c;
+    font-size: 1rem;
+    text-align:left;
+}
+
+.nameinput input,
+.nameinput textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #23395c;
+    border: 2px solid #8fb4e8;
+    border-radius: 8px;
+    outline: none;
+    background: #f5f9ff;
+}
+
+.nameinput input:focus,
+.nameinput textarea:focus {
+    background #ffffff;
+    border-color #23395c;
+    box-shadow: 0 0 0 3px rgba(35, 57, 92, 0.15);
+}
+
+#hangButton {
+    font-size: 1.3rem;
+    font-family: inherit;
+    width: 10%;
+    height: 40px;
+    transition: transform 0.2s ease-in-out;
+    border-radius: 8px;
+}
+
+#hangButton:hover {
+    background:#23395c;
+    color:#adcddf;
+    transform: scale(115%, 115%);
 }

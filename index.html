@@ -25,16 +25,17 @@
                 <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png"></label>
                 <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png"></label>
             </div>
-
-            <label for="nameInput">your name</label>
-            <input id="nameInput" type="text" maxlength="30" required>
+            <div class="nameinput">
+                <label for="nameInput">your name</label>
+                <input id="nameInput" type="text" maxlength="30" required>
 
             <label for="messageInput">your message</label>
             <textarea id="messageInput" type="text" maxlength="200" rows="4" required></textarea>
+            </div>
 
             <p class="note">everyone who visits this page can read your message, so be civil please :D</p>
 
-            <button type="submit">hang gift on tree :D</button>
+            <button type="submit" class="outline">hang gift on tree :D</button>
             <button type="button" id="formCancel" class="outline">cancel :(</button>
         </form>
     </dialog>
@@ -49,6 +50,10 @@
 
     <button id="hangButton">leave me a gift!</button>
     <button id="cancelButton" class="outline" hidden> cancel :(</button>
+
+    <section class="footer">
+        <p>made with &lt3 by Cloudy</p>
+    </section>
 
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
